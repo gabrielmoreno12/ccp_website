@@ -372,25 +372,6 @@ h1, h2, h3, h4 {
 }
 
 /* CNPJ técnico */
-.cnpj-facts .dept-name {
-    font-size: 0.75rem;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--accent);
-    font-weight: 600;
-}
-
-.cnpj-facts .card h3 {
-    margin-top: 8px;
-}
-
-.cnpj-note {
-    margin: 28px 0 32px;
-    max-width: 46rem;
-    color: var(--graphite-muted);
-    font-size: 1.02rem;
-}
-
 .cnpj-support {
     margin-bottom: 32px;
 }
