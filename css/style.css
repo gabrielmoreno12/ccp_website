@@ -96,6 +96,37 @@ a {
     width: auto;
 }
 
+.nav-social {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: 4px;
+}
+
+.nav-social-link {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: var(--brand);
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    flex: 0 0 auto;
+}
+
+.nav-social-link:hover,
+.nav-social-link:focus-visible {
+    background: var(--brand-deep);
+}
+
+.nav-social-link svg {
+    width: 18px;
+    height: 18px;
+    fill: currentColor;
+}
+
 .nav-menu {
     display: flex;
     list-style: none;
@@ -941,6 +972,11 @@ h1, h2, h3, h4 {
         display: inline-flex;
     }
 
+    .nav-social {
+        margin-left: auto;
+        margin-right: 8px;
+    }
+
     .nav-cta {
         display: none;
     }
@@ -980,6 +1016,16 @@ h1, h2, h3, h4 {
 
     .logo {
         height: 46px;
+    }
+
+    .nav-social-link {
+        width: 34px;
+        height: 34px;
+    }
+
+    .nav-social-link svg {
+        width: 17px;
+        height: 17px;
     }
 
     .hero-portrait img {
