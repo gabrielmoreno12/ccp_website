@@ -367,7 +367,7 @@ h1, h2, h3, h4 {
     width: 100%;
     height: 460px;
     object-fit: cover;
-    object-position: center 18%;
+    object-position: center 42%;
 }
 
 .hero-portrait figcaption {
@@ -712,7 +712,7 @@ h1, h2, h3, h4 {
     width: 100%;
     height: 420px;
     object-fit: cover;
-    object-position: center 18%;
+    object-position: center 42%;
 }
 
 .about-photo figcaption {
