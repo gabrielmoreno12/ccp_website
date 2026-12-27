@@ -3,441 +3,261 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CCP Soluções Contábeis - Contabilidade Moderna e Eficiente</title>
-    <meta name="description" content="CCP Soluções Contábeis oferece serviços de contabilidade completos para empresas de todos os segmentos. Mais de 25 anos de experiência no mercado.">
-    
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" sizes="32x32" href="images/logo-ccp.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="images/logo-ccp.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="images/logo-ccp.png">
-    <link rel="shortcut icon" href="images/logo-ccp.png">
-    
-    <!-- Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
-    <!-- Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <!-- CSS -->
+    <title>CCP Soluções Contábeis — Contabilidade em Florianópolis</title>
+    <meta name="description" content="CCP Soluções Contábeis oferece assessoria contábil completa há mais de 20 anos. Agende uma consultoria gratuita.">
+    <link rel="icon" type="image/png" href="images/logo-ccp.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
-    
-    <!-- AOS CSS -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
 </head>
 <body>
-    <!-- Header -->
-    <header class="header slide-in-top">
-        <nav class="navbar">
+    <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+    <header class="header">
+        <nav class="navbar" aria-label="Principal">
             <div class="container">
-                <div class="nav-brand">
-                    <a href="index.html">
-                        <img src="images/logo-ccp.png" alt="CCP Soluções Contábeis" class="logo">
-                    </a>
-                </div>
+                <a href="index.html" aria-label="CCP Soluções Contábeis — início">
+                    <img src="images/logo-ccp.png" alt="CCP Soluções Contábeis" class="logo">
+                </a>
                 <ul class="nav-menu">
-                    <li class="nav-item">
-                        <a href="#home" class="nav-link active">Início</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="sobre.html" class="nav-link">Sobre</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="servicos.html" class="nav-link">Serviços</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="contato.html" class="nav-link">Contato</a>
-                    </li>
+                    <li><a href="index.html" class="nav-link active">Início</a></li>
+                    <li><a href="sobre.html" class="nav-link">Sobre</a></li>
+                    <li><a href="servicos.html" class="nav-link">Serviços</a></li>
+                    <li><a href="contato.html" class="nav-link">Contato</a></li>
+                    <li><a href="contato.html" class="nav-cta nav-cta-mobile">Agendar consultoria</a></li>
                 </ul>
-                <div class="hamburger">
+                <a href="contato.html" class="nav-cta">Agendar consultoria</a>
+                <button class="hamburger" type="button" aria-label="Abrir menu" aria-expanded="false">
                     <span class="bar"></span>
                     <span class="bar"></span>
                     <span class="bar"></span>
-                </div>
+                </button>
             </div>
         </nav>
     </header>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <h1 class="hero-title">
-                    Soluções Contábeis <br>
-                    <span class="text-primary slide-in-left">para Você e sua Empresa</span>
-                </h1>
-                <p class="hero-subtitle">
-                    Mais de 20 anos de experiência oferecendo assessoria contábil completa, 
-                    personalizada e humanizada para empresas de todos os segmentos.
-                </p>
-                <div class="hero-buttons">
-                    <a href="contato.html" class="btn btn-primary btn-slide-in">
-                        <i class="fas fa-comments"></i>
-                        Fale Conosco
-                    </a>
-                    <a href="servicos.html" class="btn btn-outline">
-                        <i class="fas fa-arrow-right"></i>
-                        Nossos Serviços
-                    </a>
-                </div>
-            </div>
-            <div class="hero-image">
-                <img src="images/hero-contabilidade.jpg" alt="Soluções Contábeis CCP">
-            </div>
-        </div>
-    </section>
-
-    <!-- Services Highlights -->
-    <section class="services-highlights">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Nossos Principais Serviços</h2>
-                <p class="section-subtitle">Soluções completas para todas as necessidades da sua empresa</p>
-            </div>
-            <div class="services-grid">
-                <a href="servicos.html" class="service-card" data-aos="fade-up" data-aos-delay="100">
-                    <div class="service-icon">
-                        <i class="fas fa-building"></i>
-                    </div>
-                    <h3 class="service-title">Abertura de Empresa</h3>
-                    <p class="service-description">Consultoria completa para abertura do seu negócio com agilidade e segurança jurídica.</p>
-                </a>
-                <a href="servicos.html" class="service-card" data-aos="fade-up" data-aos-delay="200">
-                    <div class="service-icon">
-                        <i class="fas fa-calculator"></i>
-                    </div>
-                    <h3 class="service-title">Imposto de Renda</h3>
-                    <p class="service-description">Declaração completa do IR para pessoa física e jurídica com máxima restituição.</p>
-                </a>
-                <a href="servicos.html" class="service-card" data-aos="fade-up" data-aos-delay="300">
-                    <div class="service-icon">
-                        <i class="fas fa-certificate"></i>
-                    </div>
-                    <h3 class="service-title">Certificação Digital</h3>
-                    <p class="service-description">ECPF e ECNPJ - Certificados digitais para pessoa física e jurídica.</p>
-                </a>
-                <a href="servicos.html" class="service-card" data-aos="fade-up" data-aos-delay="400">
-                    <div class="service-icon">
-                        <i class="fas fa-users"></i>
-                    </div>
-                    <h3 class="service-title">Departamento Pessoal</h3>
-                    <p class="service-description">Gestão completa de RH, folha de pagamento e obrigações trabalhistas.</p>
-                </a>
-                <a href="servicos.html" class="service-card" data-aos="fade-up" data-aos-delay="500">
-                    <div class="service-icon">
-                        <i class="fas fa-file-invoice-dollar"></i>
-                    </div>
-                    <h3 class="service-title">Consultoria Fiscal</h3>
-                    <p class="service-description">Planejamento tributário para reduzir custos e aumentar a eficiência.</p>
-                </a>
-                <a href="servicos.html" class="service-card" data-aos="fade-up" data-aos-delay="600">
-                    <div class="service-icon">
-                        <i class="fas fa-handshake"></i>
-                    </div>
-                    <h3 class="service-title">Assessoria Empresarial</h3>
-                    <p class="service-description">Suporte estratégico para tomada de decisões e crescimento do negócio.</p>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Testimonials -->
-    <section class="testimonials">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">O que nossos clientes dizem</h2>
-                <p class="section-subtitle">Confiança e qualidade reconhecidas há mais de 20 anos</p>
-            </div>
-            <div class="testimonials-carousel">
-                <!-- Feedback real da Katherine Arroyo - MAIS RECENTE -->
-                <div class="testimonial-item active">
-                    <div class="testimonial-content">
-                        <div class="stars">
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                        </div>
-                        <p class="testimonial-text">
-                            "Atendimento rápido e muito proativo, linguagem simples e posso dizer que minha contadora é a minha parceira pra esclarecimento de dúvidas e tomada de decisões. CCP me ajuda muito."
-                        </p>
-                        <div class="testimonial-author">
-                            <div class="author-info">
-                                <h4 class="author-name">Katherine Arroyo</h4>
-                                <p class="author-position">Proprietária, Elescano</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Feedback real do Marcelo Madeira -->
-                <div class="testimonial-item">
-                    <div class="testimonial-content">
-                        <div class="stars">
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                        </div>
-                        <p class="testimonial-text">
-                            "Sou cliente da CCP Soluções e já contei com os serviços deles nas áreas fiscal, pessoal e societária. Sempre fui atendido com muita eficiência, atenção e profissionalismo. Quando contrato a CCP, sinto como se eles estivessem dentro da minha empresa, cuidando de tudo com proximidade e responsabilidade. A equipe é competente, atenciosa e resolve de verdade. Super indico!"
-                        </p>
-                        <div class="testimonial-author">
-                            <div class="author-info">
-                                <h4 class="author-name">Marcelo Madeira</h4>
-                                <p class="author-position">CEO, MPMMAIS CONSULTORIA</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Feedback real da Daniela Amaral -->
-                <div class="testimonial-item">
-                    <div class="testimonial-content">
-                        <div class="stars">
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                        </div>
-                        <p class="testimonial-text">
-                            "Super indico a CCP Soluções Contábeis! Cinara é maravilhosa, profissional incrível, rápida e eficiente, sempre com a melhor solução. Confio tanto, que já indiquei a empresa a dezenas de colegas corretores, clientes e amigos."
-                        </p>
-                        <div class="testimonial-author">
-                            <div class="author-info">
-                                <h4 class="author-name">Daniela Amaral</h4>
-                                <p class="author-position">Corretora de Imóveis, DANIELA AMARAL NEGÓCIOS IMOBILIÁRIOS</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Depoimento exemplo - Maria Silva -->
-                <div class="testimonial-item">
-                    <div class="testimonial-content">
-                        <div class="stars">
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                        </div>
-                        <p class="testimonial-text">
-                            "A CCP transformou completamente a gestão contábil da nossa empresa. O atendimento é excepcional e sempre conseguem otimizar nossos tributos."
-                        </p>
-                        <div class="testimonial-author">
-                            <div class="author-info">
-                                <h4 class="author-name">Maria Silva</h4>
-                                <p class="author-position">CEO, TechStart Ltda</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Depoimento exemplo - João Santos -->
-                <div class="testimonial-item">
-                    <div class="testimonial-content">
-                        <div class="stars">
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                        </div>
-                        <p class="testimonial-text">
-                            "Profissionais extremamente competentes e comprometidos. Desde que contratamos a CCP, nossa empresa tem crescido de forma organizada e segura."
-                        </p>
-                        <div class="testimonial-author">
-                            <div class="author-info">
-                                <h4 class="author-name">João Santos</h4>
-                                <p class="author-position">Diretor, Construtora Santos</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="testimonial-nav">
-                <button class="nav-btn prev-btn">
-                    <i class="fas fa-chevron-left"></i>
-                </button>
-                <div class="testimonial-dots">
-                    <span class="dot active" data-slide="0"></span>
-                    <span class="dot" data-slide="1"></span>
-                    <span class="dot" data-slide="2"></span>
-                    <span class="dot" data-slide="3"></span>
-                    <span class="dot" data-slide="4"></span>
-                </div>
-                <button class="nav-btn next-btn">
-                    <i class="fas fa-chevron-right"></i>
-                </button>
-            </div>
-        </div>
-    </section>
-
-    <!-- Feedback Form -->
-    <section class="feedback-form-section">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Compartilhe sua experiência</h2>
-                <p class="section-subtitle">Sua opinião é muito importante para nós! Deixe seu feedback e ajude outros empresários a conhecer nosso trabalho.</p>
-            </div>
-            <div class="feedback-form-wrapper">
-                <form id="feedbackForm" class="feedback-form">
-                    <div class="form-group-row">
-                        <div class="form-group">
-                            <label for="customerName">Nome Completo</label>
-                            <input type="text" id="customerName" name="customerName" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="customerPosition">Cargo/Posição</label>
-                            <input type="text" id="customerPosition" name="customerPosition" required>
-                        </div>
-                    </div>
-                    <div class="form-group-row">
-                        <div class="form-group">
-                            <label for="customerCompany">Empresa</label>
-                            <input type="text" id="customerCompany" name="customerCompany" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="customerEmail">E-mail</label>
-                            <input type="email" id="customerEmail" name="customerEmail" required>
-                        </div>
-                    </div>
-                    <div class="form-group">
-                        <label for="customerPhone">Telefone</label>
-                        <input type="tel" id="customerPhone" name="customerPhone" required>
-                    </div>
-                    <div class="form-group">
-                        <label>Avaliação</label>
-                        <div class="star-rating">
-                            <input type="radio" id="star5" name="rating" value="5" required>
-                            <label for="star5" class="star"><i class="fas fa-star"></i></label>
-                            <input type="radio" id="star4" name="rating" value="4">
-                            <label for="star4" class="star"><i class="fas fa-star"></i></label>
-                            <input type="radio" id="star3" name="rating" value="3">
-                            <label for="star3" class="star"><i class="fas fa-star"></i></label>
-                            <input type="radio" id="star2" name="rating" value="2">
-                            <label for="star2" class="star"><i class="fas fa-star"></i></label>
-                            <input type="radio" id="star1" name="rating" value="1">
-                            <label for="star1" class="star"><i class="fas fa-star"></i></label>
-                        </div>
-                    </div>
-                    <div class="form-group">
-                        <label for="customerFeedback">Seu Comentário</label>
-                        <textarea id="customerFeedback" name="customerFeedback" rows="4" 
-                                placeholder="Conte-nos sobre sua experiência com a CCP Soluções Contábeis..." required></textarea>
-                    </div>
-                    <div class="form-group submit-group">
-                        <button type="submit" class="btn btn-primary">
-                            <i class="fas fa-paper-plane"></i>
-                            Enviar Feedback
-                        </button>
-                    </div>
-                    <p class="feedback-note">
-                        <i class="fas fa-info-circle"></i>
-                        Seu feedback será analisado pela nossa equipe antes de ser publicado no site.
+    <main id="conteudo">
+        <section class="hero">
+            <div class="container hero-grid">
+                <div>
+                    <p class="eyebrow">CCP Soluções Contábeis</p>
+                    <h1 class="hero-title">Soluções contábeis para você e sua empresa</h1>
+                    <p class="hero-subtitle">
+                        Há mais de 20 anos, oferecemos assessoria contábil completa, personalizada e humanizada
+                        para empresas de todos os segmentos.
                     </p>
-                </form>
+                    <a href="https://wa.me/554891941981" class="btn btn-primary" data-ccp="whatsapp-link" target="_blank" rel="noopener noreferrer">Agendar consultoria gratuita</a>
+                </div>
+                <div class="hero-portrait">
+                    <figure>
+                        <img src="images/cinara.png" alt="Cinara, fundadora e CEO da CCP Soluções Contábeis">
+                        <figcaption>
+                            <strong>Cinara</strong>
+                            <span>Fundadora e CEO</span>
+                        </figcaption>
+                    </figure>
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Why Choose Us -->
-    <section class="why-choose-us">
-        <div class="container">
-            <div class="content-wrapper">
-                <div class="text-content">
-                    <h2 class="section-title">Por que escolher a CCP?</h2>
+        <section class="stats-bar" aria-label="Números da CCP">
+            <div class="container stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">500</div>
+                    <div class="stat-label">Clientes atendidos</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">20</div>
+                    <div class="stat-label">Anos de experiência</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Satisfação</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="servicos">
+            <div class="container">
+                <div class="section-header">
+                    <p class="eyebrow">Serviços</p>
+                    <h2 class="section-title">Atendimento organizado por departamento</h2>
                     <p class="section-subtitle">
-                        Experiência, qualidade e compromisso com o seu sucesso
+                        Equipe especializada nos departamentos Contábil, Fiscal, Pessoal, Financeiro e Societário.
                     </p>
-                    <div class="features-list">
-                        <div class="feature-item">
-                            <div class="feature-icon">
-                                <i class="fas fa-check-circle"></i>
-                            </div>
-                            <div class="feature-text">
-                                <h4>+20 Anos de Experiência</h4>
-                                <p>Mais de duas décadas atendendo empresas de todos os segmentos</p>
-                            </div>
-                        </div>
-                        <div class="feature-item">
-                            <div class="feature-icon">
-                                <i class="fas fa-user-tie"></i>
-                            </div>
-                            <div class="feature-text">
-                                <h4>Equipe Especializada</h4>
-                                <p>Profissionais altamente qualificados em todas as áreas contábeis</p>
-                            </div>
-                        </div>
-                        <div class="feature-item">
-                            <div class="feature-icon">
-                                <i class="fas fa-heart"></i>
-                            </div>
-                            <div class="feature-text">
-                                <h4>Atendimento Humanizado</h4>
-                                <p>Relacionamento próximo e personalizado com cada cliente</p>
-                            </div>
-                        </div>
-                        <div class="feature-item">
-                            <div class="feature-icon">
-                                <i class="fas fa-shield-alt"></i>
-                            </div>
-                            <div class="feature-text">
-                                <h4>Segurança e Confiabilidade</h4>
-                                <p>100% de confiabilidade em todos os nossos processos</p>
-                            </div>
-                        </div>
-                    </div>
                 </div>
-                <div class="stats-content">
-                    <div class="stat-item">
-                        <div class="stat-number" data-target="500">0</div>
-                        <div class="stat-label">Clientes Atendidos</div>
-                    </div>
-                    <div class="stat-item">
-                        <div class="stat-number" data-target="20">0</div>
-                        <div class="stat-label">Anos de Experiência</div>
-                    </div>
-                    <div class="stat-item">
-                        <div class="stat-number" data-target="100">0</div>
-                        <div class="stat-label">% Satisfação</div>
-                    </div>
+                <div class="cards-5">
+                    <article class="card dept-card">
+                        <div class="icon-line" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
+                        </div>
+                        <p class="dept-name">Contábil</p>
+                        <h3>Contabilidade geral</h3>
+                        <p>Escrituração, balancetes, balanço patrimonial, DRE e relatórios gerenciais.</p>
+                    </article>
+                    <article class="card dept-card">
+                        <div class="icon-line" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg>
+                        </div>
+                        <p class="dept-name">Fiscal</p>
+                        <h3>Obrigações e planejamento</h3>
+                        <p>Imposto de renda, consultoria fiscal, planejamento tributário e certificação digital.</p>
+                    </article>
+                    <article class="card dept-card">
+                        <div class="icon-line" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="16" cy="9" r="2.4"/><path d="M3.5 19c.6-3 2.8-4.5 5.5-4.5S14 16 14.5 19"/><path d="M14 14.8c1.8.3 3.3 1.5 3.8 4.2"/></svg>
+                        </div>
+                        <p class="dept-name">Pessoal</p>
+                        <h3>Departamento pessoal</h3>
+                        <p>Admissões, folha de pagamento, rescisões, eSocial e cálculos trabalhistas.</p>
+                    </article>
+                    <article class="card dept-card">
+                        <div class="icon-line" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M4 19V5"/><path d="M4 19h16"/><path d="M8 15l3.5-4 3 2.5L20 8"/></svg>
+                        </div>
+                        <p class="dept-name">Financeiro</p>
+                        <h3>Assessoria empresarial</h3>
+                        <p>Análise financeira, fluxo de caixa, relatórios gerenciais e BPO financeiro.</p>
+                    </article>
+                    <article class="card dept-card">
+                        <div class="icon-line" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg>
+                        </div>
+                        <p class="dept-name">Societário</p>
+                        <h3>Vida da empresa</h3>
+                        <p>Abertura, alterações contratuais e encerramento com segurança jurídica.</p>
+                    </article>
                 </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CTA Section -->
-    <section class="cta-section">
-        <div class="container">
-            <div class="cta-content">
-                <h2 class="cta-title">Fale com um contador agora mesmo!</h2>
-                <p class="cta-subtitle">
-                    Tire suas dúvidas, solicite uma consultoria gratuita e descubra como 
-                    podemos ajudar sua empresa a crescer de forma organizada e eficiente.
+                <p style="margin-top: 28px;">
+                    <a href="servicos.html" class="btn btn-outline">Ver todos os serviços</a>
                 </p>
-                <div class="cta-buttons">
-                    <a href="https://api.whatsapp.com/send?phone=554892226800&text=Olá! Gostaria de saber mais sobre os serviços da CCP Soluções Contábeis." 
-                       class="btn btn-primary btn-slide-in" target="_blank">
-                        <i class="fab fa-whatsapp"></i>
-                        WhatsApp
-                    </a>
-                    <a href="contato.html" class="btn btn-outline">
-                        <i class="fas fa-envelope"></i>
-                        Enviar E-mail
-                    </a>
+            </div>
+        </section>
+
+        <section class="section section-mist">
+            <div class="container split">
+                <div>
+                    <p class="eyebrow">Por que a CCP</p>
+                    <h2 class="section-title">Experiência, proximidade e confiança</h2>
+                    <p class="section-subtitle">Mais de 20 anos acompanhando empresas com atendimento claro e responsável.</p>
+                    <div class="feature-list">
+                        <div class="feature-item">
+                            <h3>Mais de 20 anos de experiência</h3>
+                            <p>Duas décadas atendendo empresas de todos os segmentos.</p>
+                        </div>
+                        <div class="feature-item">
+                            <h3>Equipe especializada</h3>
+                            <p>Profissionais qualificados em todas as áreas contábeis.</p>
+                        </div>
+                        <div class="feature-item">
+                            <h3>Atendimento humanizado</h3>
+                            <p>Relacionamento próximo e personalizado com cada cliente.</p>
+                        </div>
+                        <div class="feature-item">
+                            <h3>Segurança e confiabilidade</h3>
+                            <p>Processos cuidadosos para manter sua empresa em conformidade.</p>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <p class="eyebrow">Segmentos</p>
+                    <h2 class="section-title">Empresas que atendemos</h2>
+                    <div class="cards-2" style="margin-top: 24px;">
+                        <article class="card"><h3>Área da Saúde</h3><p>Clínicas, laboratórios e consultórios.</p></article>
+                        <article class="card"><h3>Beleza e Estética</h3><p>Salões, clínicas de estética e spas.</p></article>
+                        <article class="card"><h3>Tecnologia</h3><p>TI, desenvolvimento e consultoria.</p></article>
+                        <article class="card"><h3>Imobiliário</h3><p>Imobiliárias, corretores e construtoras.</p></article>
+                        <article class="card"><h3>Alimentação</h3><p>Restaurantes, bares e food trucks.</p></article>
+                        <article class="card"><h3>Comércio</h3><p>Lojas, e-commerces e distribuidoras.</p></article>
+                        <article class="card"><h3>Serviços</h3><p>Prestadores de serviços em geral.</p></article>
+                        <article class="card"><h3>Indústria</h3><p>Empresas industriais e de manufatura.</p></article>
+                    </div>
                 </div>
             </div>
+        </section>
+
+        <section class="section" id="depoimentos">
+            <div class="container">
+                <div class="section-header">
+                    <p class="eyebrow">Depoimentos</p>
+                    <h2 class="section-title">O que nossos clientes dizem</h2>
+                    <p class="section-subtitle">Confiança reconhecida há mais de 20 anos.</p>
+                </div>
+                <div class="testimonials-grid">
+                    <article class="card testimonial-card">
+                        <div class="quote-mark" aria-hidden="true">“</div>
+                        <blockquote>
+                            Atendimento rápido e muito proativo, linguagem simples e posso dizer que minha contadora é a minha parceira pra esclarecimento de dúvidas e tomada de decisões. CCP me ajuda muito.
+                        </blockquote>
+                        <footer>
+                            <cite>Katherine Arroyo</cite>
+                            <span class="role">Proprietária, Elescano</span>
+                        </footer>
+                    </article>
+                    <article class="card testimonial-card">
+                        <div class="quote-mark" aria-hidden="true">“</div>
+                        <blockquote>
+                            Sou cliente da CCP Soluções e já contei com os serviços deles nas áreas fiscal, pessoal e societária. Sempre fui atendido com muita eficiência, atenção e profissionalismo. Quando contrato a CCP, sinto como se eles estivessem dentro da minha empresa, cuidando de tudo com proximidade e responsabilidade. A equipe é competente, atenciosa e resolve de verdade. Super indico!
+                        </blockquote>
+                        <footer>
+                            <cite>Marcelo Madeira</cite>
+                            <span class="role">CEO, MPMMAIS CONSULTORIA</span>
+                        </footer>
+                    </article>
+                    <article class="card testimonial-card">
+                        <div class="quote-mark" aria-hidden="true">“</div>
+                        <blockquote>
+                            Super indico a CCP Soluções Contábeis! Cinara é maravilhosa, profissional incrível, rápida e eficiente, sempre com a melhor solução. Confio tanto, que já indiquei a empresa a dezenas de colegas corretores, clientes e amigos.
+                        </blockquote>
+                        <footer>
+                            <cite>Daniela Amaral</cite>
+                            <span class="role">Corretora de Imóveis, DANIELA AMARAL NEGÓCIOS IMOBILIÁRIOS</span>
+                        </footer>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-band">
+            <div class="container cta-inner">
+                <h2>Agende sua consultoria gratuita</h2>
+                <p>Conte-nos sobre a sua empresa e descubra como a CCP pode organizar a gestão contábil com clareza e proximidade.</p>
+                <a href="https://wa.me/554891941981" class="btn btn-light" data-ccp="whatsapp-link" target="_blank" rel="noopener noreferrer">Agendar consultoria gratuita</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <img src="images/logo-ccp-white.png" alt="CCP Soluções Contábeis" class="footer-logo">
+                    <p>Soluções contábeis para empresas de todos os segmentos. Sua parceira de confiança há mais de 20 anos.</p>
+                </div>
+                <div>
+                    <h3>Navegação</h3>
+                    <ul class="footer-links">
+                        <li><a href="sobre.html">Sobre</a></li>
+                        <li><a href="servicos.html">Serviços</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Contato</h3>
+                    <p>Rua Ilha dos Corais, 60<br>Vargem do Bom Jesus — Florianópolis/SC</p>
+                    <p class="contact-line"><a href="mailto:admccpsolucoes@gmail.com" data-ccp="email">admccpsolucoes@gmail.com</a></p>
+                    <p class="contact-line">WhatsApp <a href="https://wa.me/554891941981" data-ccp="whatsapp-link" target="_blank" rel="noopener noreferrer"><span data-ccp="whatsapp-display">(48) 9194-1981</span></a></p>
+                    <p class="contact-line">Instagram <a href="https://www.instagram.com/ccp_solucoescontabeis/" data-ccp="instagram-link" target="_blank" rel="noopener noreferrer"><span data-ccp="instagram-handle">@ccp_solucoescontabeis</span></a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CCP Soluções Contábeis. Todos os direitos reservados.</p>
+            </div>
         </div>
-    </section>
+    </footer>
 
-    <!-- Footer Placeholder -->
-    <div id="footer-placeholder"></div>
-
-    <!-- Scripts -->
-    <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
     <script src="js/config.js"></script>
-    <script src="js/components.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
     <script src="js/script.js"></script>
 </body>
 </html>

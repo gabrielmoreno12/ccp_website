@@ -3,482 +3,306 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Serviços - CCP Soluções Contábeis</title>
-    <meta name="description" content="Conheça todos os serviços da CCP Soluções Contábeis: abertura de empresa, contabilidade, imposto de renda, departamento pessoal e muito mais.">
-    
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" sizes="32x32" href="images/logo-ccp.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="images/logo-ccp.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="images/logo-ccp.png">
-    <link rel="shortcut icon" href="images/logo-ccp.png">
-    
-    <!-- Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
-    <!-- Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <!-- CSS -->
+    <title>Serviços — CCP Soluções Contábeis</title>
+    <meta name="description" content="Serviços da CCP Soluções Contábeis organizados pelos departamentos Contábil, Fiscal, Pessoal, Financeiro e Societário.">
+    <link rel="icon" type="image/png" href="images/logo-ccp.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
-    
-    <!-- AOS CSS -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
 </head>
 <body>
-    <!-- Header -->
+    <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
     <header class="header">
-        <nav class="navbar">
+        <nav class="navbar" aria-label="Principal">
             <div class="container">
-                <div class="nav-brand">
-                    <a href="index.html">
-                        <img src="images/logo-ccp.png" alt="CCP Soluções Contábeis" class="logo">
-                    </a>
-                </div>
+                <a href="index.html" aria-label="CCP Soluções Contábeis — início">
+                    <img src="images/logo-ccp.png" alt="CCP Soluções Contábeis" class="logo">
+                </a>
                 <ul class="nav-menu">
-                    <li class="nav-item">
-                        <a href="index.html" class="nav-link">Início</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="sobre.html" class="nav-link">Sobre</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="servicos.html" class="nav-link active">Serviços</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="contato.html" class="nav-link">Contato</a>
-                    </li>
+                    <li><a href="index.html" class="nav-link">Início</a></li>
+                    <li><a href="sobre.html" class="nav-link">Sobre</a></li>
+                    <li><a href="servicos.html" class="nav-link active">Serviços</a></li>
+                    <li><a href="contato.html" class="nav-link">Contato</a></li>
+                    <li><a href="contato.html" class="nav-cta nav-cta-mobile">Agendar consultoria</a></li>
                 </ul>
-                <div class="hamburger">
+                <a href="contato.html" class="nav-cta">Agendar consultoria</a>
+                <button class="hamburger" type="button" aria-label="Abrir menu" aria-expanded="false">
                     <span class="bar"></span>
                     <span class="bar"></span>
                     <span class="bar"></span>
-                </div>
+                </button>
             </div>
         </nav>
     </header>
 
-    <!-- Page Header -->
-    <section class="page-header">
-        <div class="container">
-            <div class="page-header-content">
-                <h1 class="page-title">Nossos Serviços</h1>
-                <p class="page-subtitle">Soluções completas para todas as necessidades da sua empresa</p>
-                <nav class="breadcrumb">
-                    <a href="index.html">Início</a>
-                    <span class="separator">/</span>
-                    <span>Serviços</span>
+    <main id="conteudo">
+        <section class="page-hero">
+            <div class="container">
+                <p class="eyebrow">O que fazemos</p>
+                <h1>Nossos serviços</h1>
+                <p class="lead">Soluções completas, organizadas pelos departamentos da CCP.</p>
+                <nav class="breadcrumb" aria-label="Navegação estrutural">
+                    <a href="index.html">Início</a> / Serviços
                 </nav>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Services Overview -->
-    <section class="services-overview">
+        <section class="section" id="servicos">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Expertise em todos os departamentos</h2>
+                    <p class="section-subtitle">
+                        Profissionais especializados nos departamentos Contábil, Fiscal, Pessoal, Financeiro e Societário,
+                        com atendimento completo e personalizado.
+                    </p>
+                </div>
+
+                <div class="dept-block" id="contabil">
+                    <div class="dept-heading">
+                        <div class="icon-line" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
+                        </div>
+                        <h2>Departamento Contábil</h2>
+                    </div>
+                    <div class="cards-single">
+                        <article class="card service-detail">
+                            <h3>Contabilidade geral</h3>
+                            <p>Gestão contábil completa para empresas de todos os portes, com conformidade e informações precisas para a tomada de decisão.</p>
+                            <ul>
+                                <li>Escrituração contábil</li>
+                                <li>Balancetes mensais</li>
+                                <li>Balanço patrimonial</li>
+                                <li>DRE (Demonstração do Resultado)</li>
+                                <li>Relatórios gerenciais</li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="dept-block" id="fiscal">
+                    <div class="dept-heading">
+                        <div class="icon-line" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg>
+                        </div>
+                        <h2>Departamento Fiscal</h2>
+                    </div>
+                    <div class="cards-3">
+                        <article class="card service-detail">
+                            <h3>Imposto de renda</h3>
+                            <p>Declaração completa para pessoa física e jurídica, com atenção às restituições e à legislação fiscal.</p>
+                            <ul>
+                                <li>IRPF — Pessoa Física</li>
+                                <li>IRPJ — Pessoa Jurídica</li>
+                                <li>Análise de deduções</li>
+                                <li>Retificação de declarações</li>
+                                <li>Parcelamento de débitos</li>
+                            </ul>
+                        </article>
+                        <article class="card service-detail">
+                            <h3>Consultoria fiscal</h3>
+                            <p>Planejamento tributário para reduzir custos fiscais e aumentar a eficiência da empresa.</p>
+                            <ul>
+                                <li>Planejamento tributário</li>
+                                <li>Análise de regime tributário</li>
+                                <li>Recuperação de impostos</li>
+                                <li>Defesas fiscais</li>
+                                <li>Parcelamentos</li>
+                            </ul>
+                        </article>
+                        <article class="card service-detail">
+                            <h3>Certificação digital</h3>
+                            <p>ECPF e ECNPJ — certificados digitais para pessoa física e jurídica, com segurança nos processos eletrônicos.</p>
+                            <ul>
+                                <li>Certificado Digital PF (ECPF)</li>
+                                <li>Certificado Digital PJ (ECNPJ)</li>
+                                <li>Renovação de certificados</li>
+                                <li>Instalação e configuração</li>
+                                <li>Suporte técnico especializado</li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="dept-block" id="pessoal">
+                    <div class="dept-heading">
+                        <div class="icon-line" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="16" cy="9" r="2.4"/><path d="M3.5 19c.6-3 2.8-4.5 5.5-4.5S14 16 14.5 19"/><path d="M14 14.8c1.8.3 3.3 1.5 3.8 4.2"/></svg>
+                        </div>
+                        <h2>Departamento Pessoal</h2>
+                    </div>
+                    <div class="cards-single">
+                        <article class="card service-detail">
+                            <h3>Departamento pessoal</h3>
+                            <p>Gestão completa de recursos humanos, folha de pagamento e cumprimento das obrigações trabalhistas.</p>
+                            <ul>
+                                <li>Admissão de funcionários</li>
+                                <li>Folha de pagamento</li>
+                                <li>Rescisões contratuais</li>
+                                <li>eSocial e obrigações</li>
+                                <li>Cálculos trabalhistas</li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="dept-block" id="financeiro">
+                    <div class="dept-heading">
+                        <div class="icon-line" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M4 19V5"/><path d="M4 19h16"/><path d="M8 15l3.5-4 3 2.5L20 8"/></svg>
+                        </div>
+                        <h2>Departamento Financeiro</h2>
+                    </div>
+                    <div class="cards-single">
+                        <article class="card service-detail">
+                            <h3>Assessoria empresarial</h3>
+                            <p>Suporte estratégico para decisões empresariais e crescimento sustentável do negócio.</p>
+                            <ul>
+                                <li>Consultoria empresarial</li>
+                                <li>Análise financeira</li>
+                                <li>Fluxo de caixa</li>
+                                <li>Relatórios gerenciais</li>
+                                <li>Planejamento estratégico</li>
+                                <li>BPO Financeiro e Contábil</li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="dept-block" id="societario">
+                    <div class="dept-heading">
+                        <div class="icon-line" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg>
+                        </div>
+                        <h2>Departamento Societário</h2>
+                    </div>
+                    <div class="cards-3">
+                        <article class="card service-detail">
+                            <h3>Abertura de empresa</h3>
+                            <p>Consultoria completa para abertura do negócio, com agilidade, segurança jurídica e escolha do regime tributário.</p>
+                            <ul>
+                                <li>Análise do melhor tipo de empresa</li>
+                                <li>Escolha do regime tributário ideal</li>
+                                <li>Registro na Junta Comercial</li>
+                                <li>Inscrições municipais e estaduais</li>
+                                <li>Alvará de funcionamento</li>
+                                <li>Alvará de Licença Sanitária</li>
+                                <li>Licença do Corpo de Bombeiros</li>
+                            </ul>
+                        </article>
+                        <article class="card service-detail">
+                            <h3>Alterações contratuais</h3>
+                            <p>Alteração e adequação de contratos sociais para acompanhar o crescimento da empresa.</p>
+                            <ul>
+                                <li>Mudança de endereço</li>
+                                <li>Alteração de objeto social</li>
+                                <li>Inclusão e exclusão de atividades</li>
+                                <li>Entrada e saída de sócios</li>
+                                <li>Aumento de capital</li>
+                                <li>Mudança de nome empresarial</li>
+                            </ul>
+                        </article>
+                        <article class="card service-detail">
+                            <h3>Encerramento de empresa</h3>
+                            <p>Processo completo de baixa empresarial, com cumprimento das obrigações legais e fiscais.</p>
+                            <ul>
+                                <li>Baixa na Receita Federal</li>
+                                <li>Baixa estadual e municipal</li>
+                                <li>Encerramento de atividades</li>
+                                <li>Parcelamento de débitos</li>
+                                <li>Distrato</li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-mist">
+            <div class="container">
+                <div class="section-header">
+                    <p class="eyebrow">Segmentos</p>
+                    <h2 class="section-title">Segmentos atendidos</h2>
+                    <p class="section-subtitle">Atendemos empresas de todos os ramos e portes, com expertise especializada.</p>
+                </div>
+                <div class="cards-4">
+                    <article class="card segment-card"><h3>Área da Saúde</h3><p>Clínicas médicas, odontológicas, laboratórios e consultórios.</p></article>
+                    <article class="card segment-card"><h3>Beleza e Estética</h3><p>Salões de beleza, clínicas de estética e spas.</p></article>
+                    <article class="card segment-card"><h3>Tecnologia</h3><p>Empresas de TI, desenvolvimento e consultoria tecnológica.</p></article>
+                    <article class="card segment-card"><h3>Imobiliário</h3><p>Imobiliárias, corretores e construtoras.</p></article>
+                    <article class="card segment-card"><h3>Alimentação</h3><p>Restaurantes, lanchonetes, bares e food trucks.</p></article>
+                    <article class="card segment-card"><h3>Comércio</h3><p>Lojas físicas, e-commerces e distribuidoras.</p></article>
+                    <article class="card segment-card"><h3>Serviços</h3><p>Prestadores de serviços em geral.</p></article>
+                    <article class="card segment-card"><h3>Indústria</h3><p>Empresas industriais e de manufatura.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <p class="eyebrow">Como trabalhamos</p>
+                    <h2 class="section-title">Um processo simples, em três etapas</h2>
+                </div>
+                <div class="process-grid">
+                    <article class="card">
+                        <div class="step-number">01</div>
+                        <h3>Agende uma consultoria</h3>
+                        <p>Agende uma consultoria gratuita para analisarmos as necessidades da sua empresa.</p>
+                    </article>
+                    <article class="card">
+                        <div class="step-number">02</div>
+                        <h3>Alinhamos a solução</h3>
+                        <p>A equipe desenvolve um atendimento personalizado para as demandas do seu negócio.</p>
+                    </article>
+                    <article class="card">
+                        <div class="step-number">03</div>
+                        <h3>Acompanhamento contínuo</h3>
+                        <p>Implementamos as rotinas e acompanhamos a empresa para mantê-la em conformidade.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-band">
+            <div class="container cta-inner">
+                <h2>Precisa de algum desses serviços?</h2>
+                <p>Agende uma consultoria gratuita e converse com a CCP sobre a realidade da sua empresa.</p>
+                <a href="https://wa.me/554891941981" class="btn btn-light" data-ccp="whatsapp-link" target="_blank" rel="noopener noreferrer">Agendar consultoria gratuita</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
         <div class="container">
-            <div class="overview-content">
-                <h2 class="section-title">Expertise em Todos os Departamentos</h2>
-                <p class="section-text">
-                    Nossa equipe é formada por profissionais especializados e altamente qualificados, 
-                    distribuídos pelos Departamentos Contábil, Fiscal, Pessoal, Financeiro e Societário, 
-                    garantindo atendimento completo e personalizado para sua empresa.
-                </p>
+            <div class="footer-grid">
+                <div>
+                    <img src="images/logo-ccp-white.png" alt="CCP Soluções Contábeis" class="footer-logo">
+                    <p>Soluções contábeis para empresas de todos os segmentos. Sua parceira de confiança há mais de 20 anos.</p>
+                </div>
+                <div>
+                    <h3>Navegação</h3>
+                    <ul class="footer-links">
+                        <li><a href="sobre.html">Sobre</a></li>
+                        <li><a href="servicos.html">Serviços</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Contato</h3>
+                    <p>Rua Ilha dos Corais, 60<br>Vargem do Bom Jesus — Florianópolis/SC</p>
+                    <p class="contact-line"><a href="mailto:admccpsolucoes@gmail.com" data-ccp="email">admccpsolucoes@gmail.com</a></p>
+                    <p class="contact-line">WhatsApp <a href="https://wa.me/554891941981" data-ccp="whatsapp-link" target="_blank" rel="noopener noreferrer"><span data-ccp="whatsapp-display">(48) 9194-1981</span></a></p>
+                    <p class="contact-line">Instagram <a href="https://www.instagram.com/ccp_solucoescontabeis/" data-ccp="instagram-link" target="_blank" rel="noopener noreferrer"><span data-ccp="instagram-handle">@ccp_solucoescontabeis</span></a></p>
+                </div>
             </div>
-            <div class="departments-grid">
-                <div class="department-item">
-                    <div class="department-icon">
-                        <i class="fas fa-calculator"></i>
-                    </div>
-                    <h3>Departamento Contábil</h3>
-                </div>
-                <div class="department-item">
-                    <div class="department-icon">
-                        <i class="fas fa-file-invoice-dollar"></i>
-                    </div>
-                    <h3>Departamento Fiscal</h3>
-                </div>
-                <div class="department-item">
-                    <div class="department-icon">
-                        <i class="fas fa-users"></i>
-                    </div>
-                    <h3>Departamento Pessoal</h3>
-                </div>
-                <div class="department-item">
-                    <div class="department-icon">
-                        <i class="fas fa-chart-line"></i>
-                    </div>
-                    <h3>Departamento Financeiro</h3>
-                </div>
-                <div class="department-item">
-                    <div class="department-icon">
-                        <i class="fas fa-handshake"></i>
-                    </div>
-                    <h3>Departamento Societário</h3>
-                </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CCP Soluções Contábeis. Todos os direitos reservados.</p>
             </div>
         </div>
-    </section>
+    </footer>
 
-    <!-- Main Services -->
-    <section class="main-services">
-        <div class="container">
-            <div class="services-grid">
-                <!-- Abertura de Empresa -->
-                <div class="service-card-detailed" data-aos="fade-up" data-aos-delay="100">
-                    <div class="service-header">
-                        <div class="service-icon">
-                            <i class="fas fa-building"></i>
-                        </div>
-                        <h3 class="service-title">Abertura de Empresa</h3>
-                    </div>
-                    <div class="service-content">
-                        <p class="service-description">
-                            Consultoria completa para abertura do seu negócio com agilidade, 
-                            segurança jurídica e escolha do melhor regime tributário.
-                        </p>
-                        <ul class="service-features">
-                            <li><i class="fas fa-check"></i> Análise do melhor tipo de empresa</li>
-                            <li><i class="fas fa-check"></i> Escolha do regime tributário ideal</li>
-                            <li><i class="fas fa-check"></i> Registro na Junta Comercial</li>
-                            <li><i class="fas fa-check"></i> Inscrições municipais e estaduais</li>
-                            <li><i class="fas fa-check"></i> Alvará de funcionamento</li>
-                            <li><i class="fas fa-check"></i> Alvará de Licença Sanitária</li>
-                            <li><i class="fas fa-check"></i> Licença do Corpo de Bombeiros</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Contabilidade -->
-                <div class="service-card-detailed" data-aos="fade-up" data-aos-delay="200">
-                    <div class="service-header">
-                        <div class="service-icon">
-                            <i class="fas fa-calculator"></i>
-                        </div>
-                        <h3 class="service-title">Contabilidade Geral</h3>
-                    </div>
-                    <div class="service-content">
-                        <p class="service-description">
-                            Gestão contábil completa para empresas de todos os portes, 
-                            garantindo conformidade e informações precisas para tomada de decisão.
-                        </p>
-                        <ul class="service-features">
-                            <li><i class="fas fa-check"></i> Escrituração contábil</li>
-                            <li><i class="fas fa-check"></i> Balancetes mensais</li>
-                            <li><i class="fas fa-check"></i> Balanço patrimonial</li>
-                            <li><i class="fas fa-check"></i> DRE (Demonstração do Resultado)</li>
-                            <li><i class="fas fa-check"></i> Relatórios gerenciais</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Imposto de Renda -->
-                <div class="service-card-detailed" data-aos="fade-up" data-aos-delay="300">
-                    <div class="service-header">
-                        <div class="service-icon">
-                            <i class="fas fa-file-alt"></i>
-                        </div>
-                        <h3 class="service-title">Imposto de Renda</h3>
-                    </div>
-                    <div class="service-content">
-                        <p class="service-description">
-                            Declaração completa do Imposto de Renda para pessoa física e jurídica, 
-                            maximizando restituições e atendendo a legislação fiscal.
-                        </p>
-                        <ul class="service-features">
-                            <li><i class="fas fa-check"></i> IRPF - Pessoa Física</li>
-                            <li><i class="fas fa-check"></i> IRPJ - Pessoa Jurídica</li>
-                            <li><i class="fas fa-check"></i> Análise de deduções</li>
-                            <li><i class="fas fa-check"></i> Retificação de declarações</li>
-                            <li><i class="fas fa-check"></i> Parcelamento de débitos</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Certificação Digital -->
-                <div class="service-card-detailed" data-aos="fade-up" data-aos-delay="400">
-                    <div class="service-header">
-                        <div class="service-icon">
-                            <i class="fas fa-certificate"></i>
-                        </div>
-                        <h3 class="service-title">Certificação Digital</h3>
-                    </div>
-                    <div class="service-content">
-                        <p class="service-description">
-                            ECPF e ECNPJ - Certificados digitais para pessoa física e jurídica, 
-                            garantindo segurança e agilidade em processos eletrônicos.
-                        </p>
-                        <ul class="service-features">
-                            <li><i class="fas fa-check"></i> Certificado Digital PF (ECPF)</li>
-                            <li><i class="fas fa-check"></i> Certificado Digital PJ (ECNPJ)</li>
-                            <li><i class="fas fa-check"></i> Renovação de certificados</li>
-                            <li><i class="fas fa-check"></i> Instalação e configuração</li>
-                            <li><i class="fas fa-check"></i> Suporte técnico especializado</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Departamento Pessoal -->
-                <div class="service-card-detailed" data-aos="fade-up" data-aos-delay="500">
-                    <div class="service-header">
-                        <div class="service-icon">
-                            <i class="fas fa-users"></i>
-                        </div>
-                        <h3 class="service-title">Departamento Pessoal</h3>
-                    </div>
-                    <div class="service-content">
-                        <p class="service-description">
-                            Gestão completa de recursos humanos, folha de pagamento e 
-                            cumprimento de todas as obrigações trabalhistas.
-                        </p>
-                        <ul class="service-features">
-                            <li><i class="fas fa-check"></i> Admissão de funcionários</li>
-                            <li><i class="fas fa-check"></i> Folha de pagamento</li>
-                            <li><i class="fas fa-check"></i> Rescisões contratuais</li>
-                            <li><i class="fas fa-check"></i> eSocial e obrigações</li>
-                            <li><i class="fas fa-check"></i> Cálculos trabalhistas</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Consultoria Fiscal -->
-                <div class="service-card-detailed" data-aos="fade-up" data-aos-delay="600">
-                    <div class="service-header">
-                        <div class="service-icon">
-                            <i class="fas fa-chart-pie"></i>
-                        </div>
-                        <h3 class="service-title">Consultoria Fiscal</h3>
-                    </div>
-                    <div class="service-content">
-                        <p class="service-description">
-                            Planejamento tributário estratégico para reduzir custos fiscais 
-                            e aumentar a eficiência da sua empresa.
-                        </p>
-                        <ul class="service-features">
-                            <li><i class="fas fa-check"></i> Planejamento tributário</li>
-                            <li><i class="fas fa-check"></i> Análise de regime tributário</li>
-                            <li><i class="fas fa-check"></i> Recuperação de impostos</li>
-                            <li><i class="fas fa-check"></i> Defesas fiscais</li>
-                            <li><i class="fas fa-check"></i> Parcelamentos</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Assessoria Empresarial -->
-                <div class="service-card-detailed" data-aos="fade-up" data-aos-delay="700">
-                    <div class="service-header">
-                        <div class="service-icon">
-                            <i class="fas fa-handshake"></i>
-                        </div>
-                        <h3 class="service-title">Assessoria Empresarial</h3>
-                    </div>
-                    <div class="service-content">
-                        <p class="service-description">
-                            Suporte estratégico para tomada de decisões empresariais e 
-                            crescimento sustentável do seu negócio.
-                        </p>
-                        <ul class="service-features">
-                            <li><i class="fas fa-check"></i> Consultoria empresarial</li>
-                            <li><i class="fas fa-check"></i> Análise financeira</li>
-                            <li><i class="fas fa-check"></i> Fluxo de caixa</li>
-                            <li><i class="fas fa-check"></i> Relatórios gerenciais</li>
-                            <li><i class="fas fa-check"></i> Planejamento estratégico</li>
-                            <li><i class="fas fa-check"></i> BPO Financeiro e Contábil</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Alterações Contratuais -->
-                <div class="service-card-detailed" data-aos="fade-up" data-aos-delay="800">
-                    <div class="service-header">
-                        <div class="service-icon">
-                            <i class="fas fa-edit"></i>
-                        </div>
-                        <h3 class="service-title">Alterações Contratuais</h3>
-                    </div>
-                    <div class="service-content">
-                        <p class="service-description">
-                            Serviços de alteração e adequação de contratos sociais para 
-                            atender às necessidades de crescimento da sua empresa.
-                        </p>
-                        <ul class="service-features">
-                            <li><i class="fas fa-check"></i> Mudança de endereço</li>
-                            <li><i class="fas fa-check"></i> Alteração de objeto social</li>
-                            <li><i class="fas fa-check"></i> Inclusão e exclusão de atividades</li>
-                            <li><i class="fas fa-check"></i> Entrada/saída de sócios</li>
-                            <li><i class="fas fa-check"></i> Aumento de capital</li>
-                            <li><i class="fas fa-check"></i> Mudança de nome empresarial</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Encerramento de Empresa -->
-                <div class="service-card-detailed" data-aos="fade-up" data-aos-delay="900">
-                    <div class="service-header">
-                        <div class="service-icon">
-                            <i class="fas fa-times-circle"></i>
-                        </div>
-                        <h3 class="service-title">Encerramento de Empresa</h3>
-                    </div>
-                    <div class="service-content">
-                        <p class="service-description">
-                            Processo completo de baixa empresarial, garantindo o cumprimento 
-                            de todas as obrigações legais e fiscais.
-                        </p>
-                        <ul class="service-features">
-                            <li><i class="fas fa-check"></i> Baixa na Receita Federal</li>
-                            <li><i class="fas fa-check"></i> Baixa estadual e municipal</li>
-                            <li><i class="fas fa-check"></i> Encerramento de atividades</li>
-                            <li><i class="fas fa-check"></i> Parcelamento de débitos</li>
-                            <li><i class="fas fa-check"></i> Distrato</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Business Types -->
-    <section class="business-types">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Segmentos Atendidos</h2>
-                <p class="section-subtitle">
-                    Atendemos empresas de todos os ramos e portes com expertise especializada
-                </p>
-            </div>
-            <div class="business-grid">
-                <div class="business-item">
-                    <div class="business-icon">
-                        <i class="fas fa-stethoscope"></i>
-                    </div>
-                    <h3>Área da Saúde</h3>
-                    <p>Clínicas médicas, odontológicas, laboratórios e consultórios</p>
-                </div>
-                <div class="business-item">
-                    <div class="business-icon">
-                        <i class="fas fa-cut"></i>
-                    </div>
-                    <h3>Beleza e Estética</h3>
-                    <p>Salões de beleza, clínicas de estética e spas</p>
-                </div>
-                <div class="business-item">
-                    <div class="business-icon">
-                        <i class="fas fa-laptop-code"></i>
-                    </div>
-                    <h3>Tecnologia</h3>
-                    <p>Empresas de TI, desenvolvimento e consultoria tecnológica</p>
-                </div>
-                <div class="business-item">
-                    <div class="business-icon">
-                        <i class="fas fa-home"></i>
-                    </div>
-                    <h3>Imobiliário</h3>
-                    <p>Imobiliárias, corretores e construtoras</p>
-                </div>
-                <div class="business-item">
-                    <div class="business-icon">
-                        <i class="fas fa-utensils"></i>
-                    </div>
-                    <h3>Alimentação</h3>
-                    <p>Restaurantes, lanchonetes, bares e food trucks</p>
-                </div>
-                <div class="business-item">
-                    <div class="business-icon">
-                        <i class="fas fa-shopping-cart"></i>
-                    </div>
-                    <h3>Comércio</h3>
-                    <p>Lojas físicas, e-commerces e distribuidoras</p>
-                </div>
-                <div class="business-item">
-                    <div class="business-icon">
-                        <i class="fas fa-tools"></i>
-                    </div>
-                    <h3>Serviços</h3>
-                    <p>Prestadores de serviços em geral</p>
-                </div>
-                <div class="business-item">
-                    <div class="business-icon">
-                        <i class="fas fa-industry"></i>
-                    </div>
-                    <h3>Indústria</h3>
-                    <p>Empresas industriais e de manufatura</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Process Section -->
-    <section class="process-section">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Como Trabalhamos</h2>
-                <p class="section-subtitle">Nosso processo personalizado em 3 etapas simples</p>
-            </div>
-            <div class="process-steps">
-                <div class="step-item" data-aos="fade-up" data-aos-delay="100">
-                    <div class="step-number">01</div>
-                    <div class="step-content">
-                        <h3 class="step-title">Agende uma Consultoria</h3>
-                        <p class="step-description">
-                            Agende uma consultoria gratuita com nossos especialistas para 
-                            analisar suas necessidades e entender seu negócio.
-                        </p>
-                    </div>
-                </div>
-                <div class="step-item" data-aos="fade-up" data-aos-delay="200">
-                    <div class="step-number">02</div>
-                    <div class="step-content">
-                        <h3 class="step-title">Fale Conosco</h3>
-                        <p class="step-description">
-                            Nossa equipe especializada desenvolve soluções personalizadas 
-                            para atender perfeitamente suas demandas empresariais.
-                        </p>
-                    </div>
-                </div>
-                <div class="step-item" data-aos="fade-up" data-aos-delay="300">
-                    <div class="step-number">03</div>
-                    <div class="step-content">
-                        <h3 class="step-title">Problema Resolvido!</h3>
-                        <p class="step-description">
-                            Implementamos as soluções e acompanhamos continuamente para 
-                            garantir que sua empresa esteja sempre em conformidade.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CTA Section -->
-    <section class="cta-section">
-        <div class="container">
-            <div class="cta-content">
-                <h2 class="cta-title">Precisa de algum desses serviços?</h2>
-                <p class="cta-subtitle">
-                    Entre em contato conosco e descubra como podemos ajudar sua empresa 
-                    a crescer de forma organizada e eficiente.
-                </p>
-                <div class="cta-buttons">
-                    <a href="contato.html" class="btn btn-primary">
-                        <i class="fas fa-comments"></i>
-                        Solicitar Orçamento
-                    </a>
-                    <a href="https://api.whatsapp.com/send?phone=5551999999999&text=Olá! Gostaria de saber mais sobre os serviços da CCP." 
-                       class="btn btn-outline" target="_blank">
-                        <i class="fab fa-whatsapp"></i>
-                        WhatsApp
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer Placeholder -->
-    <div id="footer-placeholder"></div>
-
-    <!-- Scripts -->
     <script src="js/config.js"></script>
-    <script src="js/components.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
     <script src="js/script.js"></script>
 </body>
 </html>
