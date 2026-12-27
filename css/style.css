@@ -100,7 +100,8 @@ a {
     display: flex;
     align-items: center;
     gap: 8px;
-    margin-left: 4px;
+    margin-left: 0;
+    margin-right: -10px;
 }
 
 .nav-social-link {
@@ -116,9 +117,15 @@ a {
     flex: 0 0 auto;
 }
 
+.nav-social-link {
+    transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
 .nav-social-link:hover,
 .nav-social-link:focus-visible {
     background: var(--brand-deep);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(8, 36, 100, 0.16);
 }
 
 .nav-social-link svg {
@@ -143,9 +150,31 @@ a {
     letter-spacing: 0.01em;
 }
 
+.nav-link {
+    position: relative;
+}
+
+.nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -6px;
+    height: 1.5px;
+    background: var(--brand);
+    transform: scaleX(0);
+    transform-origin: left center;
+    transition: transform 0.22s ease;
+}
+
 .nav-link:hover,
 .nav-link.active {
     color: var(--brand);
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    transform: scaleX(1);
 }
 
 .nav-cta {
@@ -159,6 +188,13 @@ a {
     border-radius: var(--radius-sm);
     font-size: 0.9rem;
     font-weight: 600;
+    transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nav-cta:hover,
+.nav-cta:focus-visible {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 14px rgba(8, 36, 100, 0.12);
 }
 
 .hamburger {
@@ -179,6 +215,19 @@ a {
     width: 18px;
     height: 1.5px;
     background: var(--brand);
+    transition: transform 0.22s ease, opacity 0.18s ease;
+}
+
+.hamburger.active .bar:nth-child(1) {
+    transform: translateY(6.5px) rotate(45deg);
+}
+
+.hamburger.active .bar:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger.active .bar:nth-child(3) {
+    transform: translateY(-6.5px) rotate(-45deg);
 }
 
 /* Type */
@@ -242,7 +291,13 @@ h1, h2, h3, h4 {
     font-weight: 600;
     font-size: 0.95rem;
     border: 1px solid transparent;
-    transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover,
+.btn:focus-visible {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 14px rgba(8, 36, 100, 0.12);
 }
 
 .btn-primary {
@@ -478,6 +533,13 @@ h1, h2, h3, h4 {
     border-radius: var(--radius);
     padding: 24px 22px;
     box-shadow: 0 1px 2px rgba(8, 36, 100, 0.03);
+    transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    border-color: var(--line-strong);
+    box-shadow: var(--shadow);
 }
 
 .card h3 {
@@ -951,7 +1013,7 @@ h1, h2, h3, h4 {
     }
 
     .nav-menu {
-        display: none;
+        display: flex;
         position: absolute;
         top: var(--header-h);
         left: 0;
@@ -962,10 +1024,23 @@ h1, h2, h3, h4 {
         flex-direction: column;
         align-items: flex-start;
         gap: 16px;
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        transform: translateY(-8px);
+        transition: opacity 0.22s ease, transform 0.22s ease, visibility 0.22s ease;
     }
 
     .nav-menu.active {
         display: flex;
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+        transform: translateY(0);
+    }
+
+    .nav-link::after {
+        display: none;
     }
 
     .hamburger {
@@ -1039,4 +1114,54 @@ h1, h2, h3, h4 {
 
 .nav-cta-mobile {
     display: none;
+}
+
+/* Motion: content stays visible unless JS opts in */
+html.js-anim .reveal {
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity 0.55s ease, transform 0.55s ease;
+    transition-delay: var(--reveal-delay, 0s);
+}
+
+html.js-anim .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+}
+
+html.js-anim .hero-enter {
+    opacity: 0;
+    transform: translateY(14px);
+    animation: hero-enter 0.7s ease forwards;
+    animation-delay: var(--hero-delay, 0s);
+}
+
+@keyframes hero-enter {
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    html.js-anim .reveal,
+    html.js-anim .hero-enter,
+    .card:hover,
+    .btn:hover,
+    .nav-social-link:hover {
+        opacity: 1;
+        transform: none;
+        box-shadow: none;
+    }
 }
