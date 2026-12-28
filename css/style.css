@@ -1143,6 +1143,102 @@ html.js-anim .hero-enter {
     }
 }
 
+/* Simulador */
+.sim-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: 24px;
+    align-items: start;
+}
+
+.sim-form,
+.sim-result,
+.sim-rates {
+    display: grid;
+    gap: 14px;
+}
+
+.sim-form h2,
+.sim-rates h2 {
+    font-size: 1.35rem;
+}
+
+.sim-form label,
+.sim-form legend {
+    display: grid;
+    gap: 6px;
+    color: var(--graphite);
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.sim-form select,
+.sim-form input[type="text"],
+.sim-form input:not([type="radio"]) {
+    width: 100%;
+    min-height: 46px;
+    padding: 10px 12px;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius-sm);
+    font: inherit;
+    color: var(--graphite);
+    background: #fff;
+}
+
+.sim-form fieldset {
+    border: 0;
+    display: grid;
+    gap: 8px;
+}
+
+.sim-choice {
+    display: flex !important;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500 !important;
+}
+
+.sim-compare {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.sim-compare h3 {
+    margin-top: 6px;
+}
+
+.sim-highlight,
+.sim-note,
+.sim-meta,
+.sim-rates p {
+    color: var(--graphite-muted);
+}
+
+.sim-points {
+    margin: 4px 0 0 18px;
+    color: var(--graphite);
+}
+
+.sim-cta {
+    margin-top: 16px;
+}
+
+.sim-rates {
+    margin-top: 16px;
+    padding: 18px;
+    background: var(--mist);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+}
+
+@media (max-width: 900px) {
+    .sim-layout,
+    .sim-compare {
+        grid-template-columns: 1fr;
+    }
+}
+
 @media (prefers-reduced-motion: reduce) {
     html {
         scroll-behavior: auto;
