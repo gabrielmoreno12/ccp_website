@@ -1153,13 +1153,13 @@ html.js-anim .hero-enter {
 
 .sim-form,
 .sim-result,
-.sim-rates {
+.sim-details {
     display: grid;
     gap: 14px;
 }
 
 .sim-form h2,
-.sim-rates h2 {
+.sim-details summary {
     font-size: 1.35rem;
 }
 
@@ -1211,7 +1211,8 @@ html.js-anim .hero-enter {
 .sim-highlight,
 .sim-note,
 .sim-meta,
-.sim-rates p {
+.sim-invite,
+.sim-details p {
     color: var(--graphite-muted);
 }
 
@@ -1220,16 +1221,31 @@ html.js-anim .hero-enter {
     color: var(--graphite);
 }
 
-.sim-cta {
-    margin-top: 16px;
+.sim-invite {
+    font-weight: 600;
+    color: var(--graphite);
 }
 
-.sim-rates {
+.sim-cta {
+    margin: 0;
+}
+
+.sim-details {
     margin-top: 16px;
-    padding: 18px;
+    padding: 16px 18px;
     background: var(--mist);
     border: 1px solid var(--line);
     border-radius: var(--radius);
+}
+
+.sim-details summary {
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--graphite);
+}
+
+.sim-details[open] summary {
+    margin-bottom: 4px;
 }
 
 @media (max-width: 900px) {

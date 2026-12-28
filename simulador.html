@@ -98,15 +98,13 @@
 
                 <div>
                     <div class="card sim-result" id="simulador-resultado" hidden></div>
-                    <p class="sim-cta">
-                        <a href="https://wa.me/554891941981" class="btn btn-primary" id="simulador-whatsapp" target="_blank" rel="noopener noreferrer" hidden>Analisar meu caso com a CCP</a>
-                    </p>
-                    <aside class="sim-rates">
-                        <h2>Alíquotas desta estimativa</h2>
-                        <p>CBS 2027: 10,4%. IBS 2027: 0,1%. PIS/Cofins no Presumido: 3,65%. PIS/Cofins no Real: 9,25%.</p>
-                        <p>Redução estimada: 60% para saúde ou educação e 30% para profissões regulamentadas.</p>
-                        <p>No Simples, o DAS e a parcela substituída são estimativas por atividade, editáveis em js/simulador-taxas.js.</p>
-                    </aside>
+                    <details class="sim-details">
+                        <summary>Como calculamos</summary>
+                        <p>A CBS de 2027 entra a 10,4% e o IBS a 0,1%. No Lucro Presumido, PIS e Cofins somam 3,65%. No Lucro Real, 9,25%, com crédito sobre as compras.</p>
+                        <p>Saúde ou educação tem redução estimada de 60% na venda. Profissões regulamentadas, 30%. O crédito sobre compras usa a alíquota cheia de 10,5%.</p>
+                        <p>No Simples, o DAS usa a alíquota efetiva da faixa, a partir da receita anualizada. Comércio vai ao Anexo I, indústria ao Anexo II, serviços e saúde ou educação ao Anexo III, e profissões regulamentadas ao Anexo V.</p>
+                        <p>No híbrido de 2027, só a parcela de PIS e Cofins sai do DAS. ICMS e ISS continuam no recolhimento. Nas primeiras faixas, essa parcela fica perto de 15% a 16% do DAS no comércio e nos serviços.</p>
+                    </details>
                 </div>
             </div>
         </section>

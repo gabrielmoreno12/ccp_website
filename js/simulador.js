@@ -1,7 +1,6 @@
 (function () {
     const form = document.getElementById("simulador-form");
     const result = document.getElementById("simulador-resultado");
-    const cta = document.getElementById("simulador-whatsapp");
     if (!form || !result || !window.SIMULADOR_TAXAS) {
         return;
     }
@@ -47,8 +46,43 @@
         return 0;
     }
 
+    function aliquotaPadrao() {
+        return taxas.cbs2027 + taxas.ibs2027;
+    }
+
     function aliquotaNova(atividade) {
-        return (taxas.cbs2027 + taxas.ibs2027) * (1 - reducao(atividade));
+        return aliquotaPadrao() * (1 - reducao(atividade));
+    }
+
+    function faixaSimples(rbt12) {
+        const limites = taxas.faixasRbt12;
+        for (let i = 0; i < limites.length; i += 1) {
+            if (rbt12 <= limites[i]) {
+                return i;
+            }
+        }
+        return limites.length - 1;
+    }
+
+    function dasEfetivo(atividade, faturamento) {
+        const rbt12 = faturamento * 12;
+        const anexoId = taxas.anexoPorAtividade[atividade];
+        const anexo = taxas.anexos[anexoId];
+        const indice = faixaSimples(rbt12);
+        const faixa = anexo.faixas[indice];
+        const aliquotaEfetiva = rbt12 > 0
+            ? Math.max(0, (rbt12 * faixa.nominal - faixa.deduzir) / rbt12)
+            : 0;
+        return {
+            anexo: anexo,
+            anexoId: anexoId,
+            faixa: indice + 1,
+            rbt12: rbt12,
+            aliquotaEfetiva: aliquotaEfetiva,
+            pisCofins: faixa.pisCofins,
+            das: faturamento * aliquotaEfetiva,
+            acimaDoLimite: rbt12 > taxas.limiteSimples
+        };
     }
 
     function readForm() {
@@ -82,20 +116,23 @@
     function calculate(input) {
         const aliq = aliquotaNova(input.atividade);
         const debitoNovo = input.faturamento * aliq;
-        const creditoNovo = Math.min(input.gastos, input.faturamento) * aliq;
+        const creditoNovo = input.gastos * aliquotaPadrao();
         const liquidoNovo = Math.max(0, debitoNovo - creditoNovo);
 
         if (input.regime === "simples") {
-            const das = input.faturamento * taxas.dasEstimado[input.atividade];
-            const parcela = taxas.parcelaDasSubstituida[input.atividade];
-            const hibrido = das * (1 - parcela) + liquidoNovo;
+            const simples = dasEfetivo(input.atividade, input.faturamento);
+            const dasRestante = simples.das * (1 - simples.pisCofins);
+            const hibrido = dasRestante + liquidoNovo;
             return {
                 tipo: "simples",
                 aliquotaNova: aliq,
-                dasDentro: das,
+                aliquotaCredito: aliquotaPadrao(),
+                simples: simples,
+                dasDentro: simples.das,
+                dasRestante: dasRestante,
                 hibrido: hibrido,
                 liquidoNovo: liquidoNovo,
-                diferenca: hibrido - das
+                diferenca: hibrido - simples.das
             };
         }
 
@@ -104,17 +141,35 @@
             hoje = input.faturamento * taxas.pisCofinsPresumido;
         } else {
             const debitoHoje = input.faturamento * taxas.pisCofinsReal;
-            const creditoHoje = Math.min(input.gastos, input.faturamento) * taxas.pisCofinsReal;
+            const creditoHoje = input.gastos * taxas.pisCofinsReal;
             hoje = Math.max(0, debitoHoje - creditoHoje);
         }
 
         return {
             tipo: "geral",
             aliquotaNova: aliq,
+            aliquotaCredito: aliquotaPadrao(),
             hoje: hoje,
             novo: liquidoNovo,
             diferenca: liquidoNovo - hoje
         };
+    }
+
+    function headline(calc) {
+        const valor = money(Math.abs(calc.diferenca));
+        if (Math.abs(calc.diferenca) < 0.5) {
+            return calc.tipo === "simples"
+                ? "Estimativa: o híbrido fica próximo do valor dentro do DAS"
+                : "Estimativa: a carga mensal fica próxima da atual";
+        }
+        if (calc.diferenca > 0) {
+            return calc.tipo === "simples"
+                ? "Estimativa: aumento de " + valor + " por mês no híbrido"
+                : "Estimativa: aumento de " + valor + " por mês em 2027";
+        }
+        return calc.tipo === "simples"
+            ? "Estimativa: redução de " + valor + " por mês no híbrido"
+            : "Estimativa: redução de " + valor + " por mês em 2027";
     }
 
     function render(input, calc) {
@@ -127,31 +182,29 @@
             const destaque = (input.vendas === "empresas" || input.vendas === "ambos")
                 ? "<p class=\"sim-highlight\">Nas vendas para outras empresas, o Simples híbrido permite destacar crédito de CBS e IBS ao cliente. Dentro do DAS, esse crédito fica limitado.</p>"
                 : "<p class=\"sim-highlight\">Nas vendas ao consumidor final, o ponto principal é o valor estimado pago pela empresa, dentro ou fora do DAS.</p>";
+            const limite = calc.simples.acimaDoLimite
+                ? " A receita anualizada passa do limite do Simples; a conta usa a última faixa só como referência."
+                : "";
             comparison =
                 "<div class=\"sim-compare\">" +
-                    "<article class=\"card\"><p class=\"dept-name\">Dentro do DAS</p><h3>" + money(calc.dasDentro) + "</h3><p>Estimativa mensal mantendo CBS e IBS no DAS.</p></article>" +
-                    "<article class=\"card\"><p class=\"dept-name\">Simples híbrido</p><h3>" + money(calc.hibrido) + "</h3><p>Estimativa mensal com CBS e IBS recolhidos por fora, líquidos de crédito.</p></article>" +
+                    "<article class=\"card\"><p class=\"dept-name\">Dentro do DAS</p><h3>" + money(calc.dasDentro) + "</h3><p>Estimativa mensal do DAS, com ICMS ou ISS e PIS/Cofins no mesmo recolhimento.</p></article>" +
+                    "<article class=\"card\"><p class=\"dept-name\">Simples híbrido</p><h3>" + money(calc.hibrido) + "</h3><p>DAS sem a parcela de PIS/Cofins, mais CBS e IBS por fora, líquidos de crédito.</p></article>" +
                 "</div>" +
                 destaque +
-                "<p class=\"sim-meta\">A próxima janela de opção é março de 2027, com efeito no segundo semestre. Alíquota estimada de CBS + IBS neste perfil: " + pct(calc.aliquotaNova) + ".</p>";
+                "<p class=\"sim-meta\">" + calc.simples.anexo.nome + ", faixa " + calc.simples.faixa +
+                ", alíquota efetiva de " + pct(calc.simples.aliquotaEfetiva) +
+                " sobre a receita anualizada. Em 2027, só " + pct(calc.simples.pisCofins) +
+                " do DAS sai do recolhimento; ICMS e ISS permanecem no DAS. Crédito sobre compras: " +
+                pct(calc.aliquotaCredito) + ". A próxima janela de opção é março de 2027." + limite + "</p>";
         } else {
             comparison =
                 "<div class=\"sim-compare\">" +
                     "<article class=\"card\"><p class=\"dept-name\">Hoje</p><h3>" + money(calc.hoje) + "</h3><p>Estimativa mensal de PIS e Cofins, líquida de créditos quando o regime permite.</p></article>" +
                     "<article class=\"card\"><p class=\"dept-name\">2027</p><h3>" + money(calc.novo) + "</h3><p>Estimativa mensal de CBS e IBS, líquida de créditos sobre compras.</p></article>" +
                 "</div>" +
-                "<p class=\"sim-meta\">A cobrança de CBS e IBS começa em 1º de março de 2027. Alíquota estimada neste perfil: " + pct(calc.aliquotaNova) + ".</p>";
+                "<p class=\"sim-meta\">A cobrança de CBS e IBS começa em 1º de março de 2027. Alíquota da venda neste perfil: " +
+                pct(calc.aliquotaNova) + ". Crédito sobre compras: " + pct(calc.aliquotaCredito) + ".</p>";
         }
-
-        result.hidden = false;
-        result.innerHTML =
-            "<div class=\"section-header\">" +
-                "<p class=\"eyebrow\">Resultado estimado</p>" +
-                "<h2 class=\"section-title\">A CCP pode analisar este cenário</h2>" +
-            "</div>" +
-            comparison +
-            "<ul class=\"sim-points\">" + points + "</ul>" +
-            "<p class=\"sim-note\">Esta é uma estimativa para conversa inicial e não substitui a análise da CCP.</p>";
 
         const message = [
             "Olá, CCP. Quero analisar meu caso na reforma tributária.",
@@ -162,19 +215,30 @@
             "Vendas para: " + labels.vendas[input.vendas],
             calc.tipo === "simples"
                 ? "Estimativa dentro do DAS: " + money(calc.dasDentro) + ". Estimativa no híbrido: " + money(calc.hibrido) + "."
-                : "Estimativa hoje (PIS/Cofins): " + money(calc.hoje) + ". Estimativa 2027 (CBS/IBS): " + money(calc.novo) + "."
+                : "Estimativa hoje (PIS/Cofins): " + money(calc.hoje) + ". Estimativa 2027 (CBS/IBS): " + money(calc.novo) + ".",
+            headline(calc) + "."
         ].join("\n");
 
         const base = (window.CCP_CONFIG && window.CCP_CONFIG.contato.whatsapp.url) || "https://wa.me/554891941981";
-        cta.href = base + "?text=" + encodeURIComponent(message);
-        cta.hidden = false;
+
+        result.hidden = false;
+        result.innerHTML =
+            "<div class=\"section-header\">" +
+                "<p class=\"eyebrow\">Resultado estimado</p>" +
+                "<h2 class=\"section-title\">" + headline(calc) + "</h2>" +
+            "</div>" +
+            comparison +
+            "<ul class=\"sim-points\">" + points + "</ul>" +
+            "<p class=\"sim-note\">Esta é uma estimativa para conversa inicial e não substitui a análise da CCP.</p>" +
+            "<p class=\"sim-invite\">A CCP pode analisar este cenário com os números da sua empresa.</p>" +
+            "<p class=\"sim-cta\"><a href=\"" + base + "?text=" + encodeURIComponent(message) + "\" class=\"btn btn-primary\" id=\"simulador-whatsapp\" target=\"_blank\" rel=\"noopener noreferrer\">Analisar meu caso com a CCP</a></p>";
     }
 
     function update() {
         const input = readForm();
         if (!input.regime || !input.atividade || !input.vendas || !(input.faturamento > 0) || !(input.gastos >= 0)) {
             result.hidden = true;
-            cta.hidden = true;
+            result.innerHTML = "";
             return;
         }
         render(input, calculate(input));
